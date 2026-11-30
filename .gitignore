@@ -1,0 +1,12 @@
+*.pkg
+*.pkg.part*
+*.o
+*.elf
+*.log
+.env
+*.key
+*.pem
+/build/
+/Profiles/
+/Songs/
+/Downloads/
