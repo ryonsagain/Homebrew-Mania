@@ -6,7 +6,7 @@ Developed by **SBUXSURG with AI assistance**. Inspired by [StepMania](https://gi
 
 ## Development baseline
 
-Version 1.21 — build 0168 (`RHYM00168`). Release candidate; final hardware validation pending.
+Version 1.22 — build 0169 (`RHYM00169`). Release candidate; final hardware validation pending.
 
 ## Features
 
@@ -31,3 +31,7 @@ Source and binary publication are pending licensing, asset and hardware validati
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
 
 Thank you to the developers, artists and contributors of all three projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
+
+## Public release candidate
+
+Build 0169 is the current development baseline. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
