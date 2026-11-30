@@ -3,3 +3,11 @@
 Homebrew Mania — DDRSURGE with AI Assistance.
 
 Acknowledgments: StepMania, ITGmania, Simply Love, OpenOrbis and FFmpeg contributors. Third-party assets and dependencies retain their respective rights and licenses. Full attribution and redistribution review pending.
+
+## Upstream projects and acknowledgments
+
+- [StepMania](https://github.com/stepmania/stepmania) — foundational four-panel rhythm game, chart formats and gameplay conventions. [Website](https://www.stepmania.com/).
+- [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference. [Website](https://www.itgmania.com/).
+- [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
+
+Thank you to the developers, artists and contributors of all three projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
