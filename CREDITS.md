@@ -1,6 +1,6 @@
 # Credits
 
-Developed by **ryonsagain with ai assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
+Developed by **SBUXSURG with ai assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 Acknowledgments: StepMania, ITGmania, Simply Love, OpenOrbis and FFmpeg contributors. Third-party assets and dependencies retain their respective rights and licenses. Full attribution and redistribution review pending.
 
