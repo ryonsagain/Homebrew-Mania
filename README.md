@@ -2,7 +2,7 @@
 
 A native hardware-accelerated four-panel rhythm game for PlayStation 4 homebrew, inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
-**Developer:** DDRSURGE with AI Assistance
+**Developer:** ryonsagain with ai assistance
 
 ## Development baseline
 
