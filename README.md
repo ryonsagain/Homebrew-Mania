@@ -16,6 +16,10 @@ Version 1.22 — build 0169 (`RHYM00169`). Release candidate; final hardware val
 - Integrated song pack downloads and song management
 - Offline-first gameplay with optional GrooveStats integration
 
+## License
+
+Homebrew Mania's intended project license is **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](LICENSE) for the full license text and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and asset licensing. Third-party materials retain their applicable licenses; this notice does not grant rights to redistribute materials not owned or authorized by the project. Public distribution remains pending compatibility and asset review. Corresponding source and build scripts must accompany or be made available with GPL-covered binary releases as required by the license.
+
 ## Project status
 
 PS4 maintenance and release preparation. Switch and PS5 are future research targets, not supported releases.
