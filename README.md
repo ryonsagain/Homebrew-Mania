@@ -6,7 +6,7 @@ Developed by **SBUXSURG with AI assistance**. Inspired by [StepMania](https://gi
 
 ## Development baseline
 
-Version 1.22 — build 0169 (`RHYM00169`). Release candidate; final hardware validation pending.
+Version 1.45 — build 0192. Native PS4 package compiled; hardware validation pending.
 
 ## Features
 
@@ -38,4 +38,4 @@ Thank you to the developers, artists and contributors of all three projects. Hom
 
 ## Public release candidate
 
-Build 0169 is the current development baseline. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
+Build 0192 is the current development baseline. It introduces automatic WebP-to-PNG artwork caching with original-file preservation and decoding fallback. A Linux development kit has been assembled with OpenOrbis and PS4 FFmpeg dependencies; a clean relocated build remains unverified. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
