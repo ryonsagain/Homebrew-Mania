@@ -2,11 +2,11 @@
 
 A native hardware-accelerated four-panel rhythm game for PlayStation 4 homebrew, inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
-Developed by **SBUXSURG with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
+Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 ## Development baseline
 
-Version 1.45 — build 0192. Native PS4 package compiled; hardware validation pending.
+Version 1.59 — build 0205. Native PS4 package compiled; hardware validation pending.
 
 ## Features
 
@@ -38,4 +38,4 @@ Thank you to the developers, artists and contributors of all three projects. Hom
 
 ## Public release candidate
 
-Build 0192 is the current development baseline. It introduces automatic WebP-to-PNG artwork caching with original-file preservation and decoding fallback. A Linux development kit has been assembled with OpenOrbis and PS4 FFmpeg dependencies; a clean relocated build remains unverified. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
+Build 0205 (v1.59) is the current release baseline, as reported in the development records. DevKit 2.2 archive verification was reported complete, including source, PKG, SDK, dependencies and logs. A clean relocated build remains unverified. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
