@@ -1,3 +1,9 @@
+## v1.65 — build 0211 (release candidate)
+
+- Correct in-game developer credit to Ryonsagain with AI assistance.
+- Preserve existing third-party acknowledgements and gameplay.
+- Final hardware and redistribution validation pending.
+
 ## v1.45 — build 0192
 
 - Automatic WebP-to-PNG artwork conversion and persistent cache, with signature detection, source-change invalidation and fallback decoding.
