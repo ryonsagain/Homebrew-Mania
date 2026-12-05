@@ -6,7 +6,7 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 
 ## Development baseline
 
-Version 1.59 — build 0205. Native PS4 package compiled; hardware validation pending.
+Version 1.65 — build 0211 (release candidate). Final hardware validation pending.
 
 ## Features
 
@@ -38,4 +38,4 @@ Thank you to the developers, artists and contributors of all three projects. Hom
 
 ## Public release candidate
 
-Build 0205 (v1.59) is the current release baseline, as reported in the development records. DevKit 2.2 archive verification was reported complete, including source, PKG, SDK, dependencies and logs. A clean relocated build remains unverified. It is distributed without bundled playable songs or SM/SSC charts. Users can import their own songs or use Download Content. Hardware testing and remaining asset licensing review are pending. The complete source archive is not yet uploaded to this repository.
+Build 0211 (v1.65) is the current release candidate. Developer credit: Ryonsagain with AI assistance. See [release notes](docs/releases/0211.md). Final hardware validation, redistribution review and publication of the matching source and binary remain pending.
