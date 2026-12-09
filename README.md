@@ -6,12 +6,12 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 
 ## Development baseline
 
-Version 1.65 — build 0211 (release candidate). Final hardware validation pending.
+Version 1.71 — build 0217 (stable release candidate). Final hardware validation pending.
 
 ## Features
 
 - SM/SSC charts, single, doubles and two-player gameplay
-- Custom controller and dance pad mappings
+- Custom controller and dance pad mappings, including USB keyboard gameplay mappings
 - Timing modifiers, profiles and persistent scores
 - Integrated song pack downloads and song management
 - Offline-first gameplay with optional GrooveStats integration
@@ -34,8 +34,10 @@ Source and binary publication are pending licensing, asset and hardware validati
 - [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference. [Website](https://www.itgmania.com/).
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
 
-Thank you to the developers, artists and contributors of all three projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
+- [RetroArch / Libretro](https://github.com/libretro/RetroArch) — PS4 keyboard input implementation reference and contribution; exact source attribution and license review pending.
+
+Thank you to the developers, artists and contributors of these projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
 
 ## Public release candidate
 
-Build 0211 (v1.65) is the current release candidate. Developer credit: Ryonsagain with AI assistance. See [release notes](docs/releases/0211.md). Final hardware validation, redistribution review and publication of the matching source and binary remain pending.
+Build 0217 (v1.71) is the current stable release candidate. Developer credit: Ryonsagain with AI assistance. See the [changelog](CHANGELOG.md) for planned release changes and [previous release notes](docs/releases/0211.md). Final hardware validation, redistribution review and publication of the matching source and binary remain pending.
