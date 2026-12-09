@@ -10,4 +10,6 @@ Acknowledgments: StepMania, ITGmania, Simply Love, OpenOrbis and FFmpeg contribu
 - [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference. [Website](https://www.itgmania.com/).
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
 
-Thank you to the developers, artists and contributors of all three projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
+- [RetroArch / Libretro](https://github.com/libretro/RetroArch) — PS4 keyboard input implementation reference and contribution; exact source attribution and license review pending.
+
+Thank you to the developers, artists and contributors of these projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
