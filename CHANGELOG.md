@@ -1,3 +1,14 @@
+## v1.71 — build 0217 (stable release candidate)
+
+Release scope (final hardware validation pending):
+
+- USB keyboard support and customizable gameplay mappings; acknowledge RetroArch/Libretro.
+- Finer input calibration and workout input eligibility refinements.
+- Expanded noteskin selection and DDR Rainbow/Vivid animation ceiling of 16 FPS.
+- Faster held body-weight adjustment and readability refinements for target score, step statistics and timing error displays.
+- Manual give-up timer reduced to 1.5 seconds.
+- Four-part development kit with legacy OpenSSL 1.1 packaging compatibility (Fiona); clean rebuild and redistribution review pending.
+
 ## v1.65 — build 0211 (release candidate)
 
 - Correct in-game developer credit to Ryonsagain with AI assistance.
