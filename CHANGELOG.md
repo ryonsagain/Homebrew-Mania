@@ -1,3 +1,14 @@
+# Changelog
+
+## v1.72 — build 0219 (current recommended release)
+
+- Refined Purple and Starburst noteskins.
+- Corrected independent player noteskin rendering in Versus mode.
+- Improved startup reliability.
+- Title ID: RHYM00211. Install over the previous version, preserving the song library and settings.
+
+[Release and checksum](https://github.com/ryonsagain/Homebrew-Mania/releases/tag/v1.72). GitHub currently labels the release as a pre-release.
+
 ## v1.71 — build 0217 (stable release candidate)
 
 Release scope (final hardware validation pending):
@@ -23,7 +34,6 @@ Release scope (final hardware validation pending):
 - Assemble Linux development kit; relocated clean-build and PS4 hardware validation remain pending.
 - Artwork diagnostics: `/data/StepMania/Logs/artwork0192.txt`.
 
-# Changelog
 
 ## 1.21 / 0168 — release candidate
 
