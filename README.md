@@ -1,12 +1,12 @@
-# Homebrew Mania
+# Homebrew Mania — PS4
 
 A native hardware-accelerated four-panel rhythm game for PlayStation 4 homebrew, inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
-Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
+Developed by **Ryonsagain with AI assistance**.
 
 ## Development baseline
 
-Version 1.71 — build 0217 (stable release candidate). Final hardware validation pending.
+Version 1.72 — [release tag](https://github.com/ryonsagain/Homebrew-Mania/tree/v1.72). See [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania/releases) for available builds and downloads.
 
 ## Features
 
@@ -18,15 +18,15 @@ Version 1.71 — build 0217 (stable release candidate). Final hardware validatio
 
 ## License
 
-Homebrew Mania's intended project license is **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](LICENSE) for the full license text and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and asset licensing. Third-party materials retain their applicable licenses; this notice does not grant rights to redistribute materials not owned or authorized by the project. Public distribution remains pending compatibility and asset review. Corresponding source and build scripts must accompany or be made available with GPL-covered binary releases as required by the license.
+Homebrew Mania's intended project license is **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](LICENSE) for the full license text and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and asset licensing. Third-party materials retain their applicable licenses; this notice does not grant rights to redistribute materials not owned or authorized by the project. See the release-specific notes for distribution status and applicable compatibility, asset and source review. Corresponding source and build scripts must accompany or be made available with GPL-covered binary releases as required by the license.
 
 ## Project status
 
-PS4 maintenance and release preparation. Switch and PS5 are future research targets, not supported releases.
+The original PS4 edition is in maintenance. Native PS3 and PS5 editions are now publicly available as separate Homebrew Mania projects. Switch remains a research target, not a released edition.
 
 See [credits](CREDITS.md), [changelog](CHANGELOG.md) and [development notes](docs/DEVELOPMENT.md).
 
-Source and binary publication are pending licensing, asset and hardware validation. No song packs are distributed by this repository.
+See [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania/releases) for available release assets and their status. No song packs are distributed by this repository.
 
 ## Upstream projects and acknowledgments
 
@@ -38,6 +38,16 @@ Source and binary publication are pending licensing, asset and hardware validati
 
 Thank you to the developers, artists and contributors of these projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
 
-## Public release candidate
+## Releases
 
-Build 0217 (v1.71) is the current stable release candidate. Developer credit: Ryonsagain with AI assistance. See the [changelog](CHANGELOG.md) for planned release changes and [previous release notes](docs/releases/0211.md). Final hardware validation, redistribution review and publication of the matching source and binary remain pending.
+- [Official GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania/releases)
+- [Version 1.72 tag](https://github.com/ryonsagain/Homebrew-Mania/tree/v1.72)
+- [Changelog](CHANGELOG.md)
+- [Previous release notes](docs/releases/0211.md)
+
+Build 0217 (v1.71) was the earlier stable release candidate. Consult the individual release notes for the corresponding package, source materials and validation status.
+
+## Related projects
+
+- [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
+- [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
