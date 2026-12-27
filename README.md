@@ -6,7 +6,9 @@ Developed by **Ryonsagain with AI assistance**.
 
 ## Development baseline
 
-Version 1.72 — [release tag](https://github.com/ryonsagain/Homebrew-Mania/tree/v1.72). See [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania/releases) for available builds and downloads.
+**Version:** [v1.72 — build 0219 (recommended)](https://github.com/ryonsagain/Homebrew-Mania/releases/tag/v1.72)  
+**Title ID:** RHYM00211  
+**Status:** Published; described as a stable release in its release notes and currently labeled pre-release on GitHub.
 
 ## Features
 
@@ -41,13 +43,16 @@ Thank you to the developers, artists and contributors of these projects. Homebre
 ## Releases
 
 - [Official GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania/releases)
-- [Version 1.72 tag](https://github.com/ryonsagain/Homebrew-Mania/tree/v1.72)
+- [Download v1.72 (recommended)](https://github.com/ryonsagain/Homebrew-Mania/releases/tag/v1.72)
+- [PKG](https://github.com/ryonsagain/Homebrew-Mania/releases/download/v1.72/Homebrew-Mania-v1.72.pkg) · [SHA-256 checksum](https://github.com/ryonsagain/Homebrew-Mania/releases/download/v1.72/Homebrew-Mania-v1.72.sha256)
 - [Changelog](CHANGELOG.md)
 - [Previous release notes](docs/releases/0211.md)
 
-Build 0217 (v1.71) was the earlier stable release candidate. Consult the individual release notes for the corresponding package, source materials and validation status.
+Build 0219 (v1.72) refines Purple and Starburst noteskins, corrects independent Versus noteskin rendering and improves startup reliability. Build 0217 (v1.71) and v1.65 are historical releases. The [v1.65 source archive](https://github.com/ryonsagain/Homebrew-Mania/releases/tag/v1.65) is for that earlier build; matching v1.72 corresponding source and build instructions are not currently listed as release assets.
 
 ## Related projects
 
 - [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
 - [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
+
+**Luna Arrows / Starburst — creative design with ChatGPT (OpenAI).**
