@@ -54,5 +54,6 @@ Build 0219 (v1.72) refines Purple and Starburst noteskins, corrects independent 
 
 - [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
 - [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
+- [Homebrew Mania Lite for Nintendo 3DS](https://github.com/ryonsagain/Homebrew-Mania-Lite) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases)
 
 **Luna Arrows / Starburst — creative design with ChatGPT (OpenAI).**
