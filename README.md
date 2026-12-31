@@ -24,7 +24,7 @@ Homebrew Mania's intended project license is **GNU General Public License v3.0 o
 
 ## Project status
 
-The original PS4 edition is in maintenance. Native PS3 and PS5 editions are now publicly available as separate Homebrew Mania projects. Switch remains a research target, not a released edition.
+The original PS4 edition is in maintenance. Native PS3, PS5, Nintendo 3DS and Nintendo DSi editions are now publicly available. Switch remains a research target, not a released edition.
 
 See [credits](CREDITS.md), [changelog](CHANGELOG.md) and [development notes](docs/DEVELOPMENT.md).
 
@@ -54,6 +54,7 @@ Build 0219 (v1.72) refines Purple and Starburst noteskins, corrects independent 
 
 - [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
 - [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
-- [Homebrew Mania Lite for Nintendo 3DS](https://github.com/ryonsagain/Homebrew-Mania-Lite) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases)
+- [Homebrew Mania Lite for Nintendo 3DS](https://github.com/ryonsagain/Homebrew-Mania-Lite) — [3DS v1.1](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/v1.1)
+- [Homebrew Mania Lite for Nintendo DSi](https://github.com/ryonsagain/Homebrew-Mania-Lite) — [DSi v1.0](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/dsi-v1.0)
 
 **Luna Arrows / Starburst — creative design with ChatGPT (OpenAI).**
